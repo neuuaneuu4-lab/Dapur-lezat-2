@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dapur Lezat - Restoran</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- TAILWIND CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #faf9f6;
+            overflow-x: hidden;
+        }
+
+        #slider {
+            display: flex;
+            width: 400%;
+            transition: transform 0.7s ease-in-out;
+        }
+
+        .page {
+            width: 25%;
+            flex-shrink: 0;
+            min-height: 100vh;
+        }
+
+        .nav-link.active {
+            color: #b45309;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= MENU NAVIGASI ================= -->
+
+<nav class="bg-white px-6 md:px-12 py-6 flex justify-between items-center sticky top-0 z-50 shadow-sm">
+
+    <h1 class="text-xl md:text-2xl font-bold">
+        Dapur<span class="text-orange-700">Lezat.</span>
+    </h1>
+
+    <div class="flex md:gap-8 text-xs md:text-sm">
+
+        <!-- <button onclick="pindahHalaman(0)" id="nav0"
+        class="nav-link active">Home</button>
+
+        <button onclick="pindahHalaman(1)" id="nav1"
+        class="nav-link">Produk</button>
+
+        <button onclick="pindahHalaman(2)" id="nav2"
+        class="nav-link">Tentang</button>
+
+        <button onclick="pindahHalaman(3)" id="nav3"
+        class="nav-link">Testimoni</button> -->
+
+
+        <ul class="flex gap-8">
+            <li><a href="index.html">Index</a></li>
+            <li><a href="produk.html">Produk</a></li>
+            <li><a href="tentang.html">Tentang</a></li>
+            <li><a href="testimoni.html">Testimoni</a></li>
+        </ul>
+
+    </div>
+
+</nav>
+
+
+<!-- ================= SLIDE HALAMAN ================= -->
+
+<div class="overflow-hidden">
+<div id="slider">
+
+
+<!-- ================= 1. HOME ================= -->
+
+<section class="page px-6 md:px-16 py-10">
+
+    <div class="bg-[#eee5d6] rounded-2xl p-8 md:p-14 flex flex-col md:flex-row items-center gap-8">
+
+        <div class="md:w-1/2">
+
+            <p class="text-orange-800 text-sm font-bold mb-4">
+                SELAMAT DATANG DI DAPUR LEZAT
+            </p>
+
+            <h2 class="text-4xl md:text-5xl font-bold leading-tight text-[#35251e]">
+
+                Makanan Lezat,
+                <span class="text-orange-800">
+                    Hari Lebih Menyenangkan.
+                </span>
+
+            </h2>
+
+            <p class="text-gray-600 mt-5 leading-relaxed">
+
+                Nikmati berbagai pilihan makanan lezat
+                dengan cita rasa istimewa, bahan berkualitas,
+                dan harga yang bersahabat.
+
+            </p>
+
+            <button onclick="pindahHalaman(1)"
+            class="bg-[#35251e] text-white px-7 py-3 rounded-full mt-7 hover:bg-orange-800">
+
+                Lihat Produk →
+
+            </button>
+
+        </div>
+
+        <div class="md:w-1/2">
+
+            <img
+            src="tampilan awal.avif"
+            class="w-full h-72 md:h-96 object-cover rounded-2xl"
+            alt="Hidangan makanan">
+
+        </div>
+
+    </div>
+
+    <div class="text-center mt-16">
+
+        <p class="text-orange-800 font-bold text-sm">
+            PILIHAN MAKANAN KAMI
+        </p>
+
+        <h2 class="text-3xl font-bold text-[#35251e] mt-2">
+            Menu Makanan Favorit
+        </h2>
+
+        <p class="text-gray-500 mt-3">
+            Temukan makanan favoritmu bersama Dapur Lezat.
+        </p>
+
+    </div>
+
+</section>
+    </div>
+</div>
+
+<!-- ================= BAGIAN BAWAH ================= -->
+
+ <footer class="bg-[#35251e] text-white px-8 md:px-16 py-12">
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+
+        <div>
+
+            <h2 class="text-2xl font-bold mb-4">
+                Dapur Lezat.
+            </h2>
+
+            <p class="text-gray-400 text-sm">
+                Menyajikan makanan lezat untuk kebahagiaan bersama.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3 class="font-bold mb-4">
+                Menu Halaman
+            </h3>
+
+            <div class="flex flex-col gap-3 text-gray-400 text-sm">
+
+                <button onclick="pindahHalaman(0)" class="text-left">
+                    Home
+                </button>
+
+                <button onclick="pindahHalaman(1)" class="text-left">
+                    Produk
+                </button>
+
+                <button onclick="pindahHalaman(2)" class="text-left">
+                    Tentang
+                </button>
+
+                <button onclick="pindahHalaman(3)" class="text-left">
+                    Testimoni
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div>
+
+            <h3 class="font-bold mb-4">
+                Hubungi Kami
+            </h3>
+
+            <p class="text-gray-400 text-sm">
+                Email: dapurlezat@gmail.com
+            </p>
+
+            <p class="text-gray-400 text-sm mt-2">
+                Instagram: @dapurlezat
+            </p>
+
+            <p class="text-gray-400 text-sm mt-2">
+                WhatsApp: 08xxxxxxxxxx
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="border-t border-gray-700 mt-10 pt-6 text-center">
+
+        <p class="text-gray-400 text-sm">
+            © 2026 Dapur Lezat. Hak Cipta Dilindungi.
+        </p>
+
+    </div>
+
+</footer>
+</body>
+</html>
